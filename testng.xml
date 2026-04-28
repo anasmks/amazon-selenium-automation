@@ -1,0 +1,13 @@
+<suite name="Parallel Test Suite" thread-count="2" parallel="methods" >
+
+    <listeners>
+        <listener class-name="utils.ExtentListener"/>
+    </listeners>
+
+    <test name="PLP Tests">
+        <classes>
+            <class name="tests.PLPTestCase"/>
+        </classes>
+    </test>
+
+</suite>
